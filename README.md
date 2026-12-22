@@ -22,6 +22,7 @@ Then open <http://localhost:8000>. Opening `index.html` directly from disk does 
 | `js/art.js` | All drawings, as SVG |
 | `js/pig.js` | The pig: its joints, poses and dance moves |
 | `js/audio.js` | All sounds, made in the browser |
+| `print/` | The QR code and a printable A6 card, both for <https://luc-vdlee.github.io/Mama-kado/> |
 
 To change the final message or the delivery month, edit the text in `index.html`. The length of the fight is `FIGHT` in `js/main.js`.
 
