@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="nl">
+<head>
+<meta charset="utf-8">
+<title>Een cadeautje voor jou</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Tik op de strik.">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#bd1622">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%23bd1622'/%3E%3Cpath d='M13 0h6v32h-6zM0 13h32v6H0z' fill='%23f4b72f'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/caesar-dressing-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="holy" aria-hidden="true"><div class="rays"></div><div class="glow"></div></div>
+<svg id="stage" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"></svg>
+<button id="hot" type="button" aria-label="Maak de strik los"></button>
+<main id="card" hidden>
+  <h1>Vrolijk kerstfeest!</h1>
+  <p>De tas is voor jou. De ham-maker ook. Het varken wilde niet reageren.</p>
+  <p class="delivery"><strong>Bezorging: mei 2027.</strong><br>Goede ham heeft tijd nodig.</p>
+  <button id="again" type="button">Pak het weer in</button>
+</main>
+<p id="live" class="sr-only" aria-live="polite"></p>
+<noscript>Zet JavaScript aan om je cadeautje uit te pakken.</noscript>
+<script src="vendor/gsap.min.js"></script>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>
